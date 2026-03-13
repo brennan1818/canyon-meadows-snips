@@ -1,0 +1,1584 @@
+<!DOCTYPE html>
+<!-- saved from url=(0236)file:///Users/brennanl/Library/Application%20Support/Claude/local-agent-mode-sessions/41c262e5-e784-4b31-aadc-33b22617dba1/ec5159c8-e6e0-4679-be53-6bd85c5a4912/local_90bdfd30-9d8a-40a2-b03f-82b77607f676/outputs/canyon-meadows-snips.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canyon Meadows Snips</title>
+<style>
+  :root {
+    --green-dark: #1a3c2a;
+    --green-mid: #2d5f3f;
+    --green-light: #3d7a52;
+    --green-pale: #e8f5e9;
+    --gold: #c5a55a;
+    --gold-light: #f5e6b8;
+    --white: #ffffff;
+    --gray-50: #f8f9fa;
+    --gray-100: #f1f3f5;
+    --gray-200: #e9ecef;
+    --gray-300: #dee2e6;
+    --gray-400: #ced4da;
+    --gray-500: #adb5bd;
+    --gray-600: #868e96;
+    --gray-700: #495057;
+    --gray-800: #343a40;
+    --gray-900: #212529;
+    --red: #c0392b;
+    --blue: #2980b9;
+    --birdie: #27ae60;
+    --eagle: #f39c12;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background: var(--gray-50);
+    color: var(--gray-800);
+    min-height: 100vh;
+  }
+
+  /* Header */
+  .header {
+    background: linear-gradient(135deg, var(--green-dark), var(--green-mid));
+    color: var(--white);
+    padding: 20px 16px 12px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  }
+  .header h1 {
+    font-size: 1.6rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .header .subtitle {
+    font-size: 0.8rem;
+    color: var(--gold);
+    letter-spacing: 1px;
+  }
+
+  /* Navigation */
+  .nav {
+    display: flex;
+    background: var(--green-dark);
+    border-bottom: 2px solid var(--gold);
+    overflow-x: auto;
+  }
+  .nav button {
+    flex: 1;
+    min-width: 80px;
+    padding: 12px 8px;
+    background: none;
+    border: none;
+    color: var(--gray-400);
+    font-family: inherit;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s;
+    border-bottom: 3px solid transparent;
+    white-space: nowrap;
+  }
+  .nav button:hover { color: var(--white); }
+  .nav button.active {
+    color: var(--gold);
+    border-bottom-color: var(--gold);
+    background: rgba(197,165,90,0.1);
+  }
+
+  /* Pages */
+  .page { display: none; padding: 16px; max-width: 900px; margin: 0 auto; }
+  .page.active { display: block; }
+
+  /* Cards */
+  .card {
+    background: var(--white);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    border: 1px solid var(--gray-200);
+  }
+  .card h2 {
+    font-size: 1.1rem;
+    color: var(--green-dark);
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--gray-200);
+  }
+  .card h3 {
+    font-size: 0.95rem;
+    color: var(--green-mid);
+    margin-bottom: 8px;
+  }
+
+  /* Course Table */
+  .course-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+  }
+  .course-table th {
+    background: var(--green-dark);
+    color: var(--white);
+    padding: 8px 6px;
+    text-align: center;
+    font-weight: normal;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+  .course-table td {
+    padding: 8px 6px;
+    text-align: center;
+    border-bottom: 1px solid var(--gray-200);
+  }
+  .course-table tr:nth-child(even) { background: var(--gray-50); }
+  .course-table .par3 { color: var(--blue); font-weight: bold; }
+  .course-table .par5 { color: var(--green-mid); font-weight: bold; }
+  .course-table .tee-black { background: var(--gray-900); color: var(--white); font-size: 0.7rem; padding: 2px 6px; border-radius: 3px; }
+  .course-table .tee-grey { background: var(--gray-500); color: var(--white); font-size: 0.7rem; padding: 2px 6px; border-radius: 3px; }
+  .course-table .out-in {
+    background: var(--green-dark);
+    color: var(--gold);
+    font-weight: bold;
+  }
+
+  /* Birdie Card */
+  .birdie-grid {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 4px;
+    margin-bottom: 8px;
+  }
+  .birdie-grid.back9 { margin-top: 8px; }
+  .birdie-cell {
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    position: relative;
+    border: 1px solid var(--gray-300);
+    background: var(--white);
+  }
+  .birdie-cell .hole-num {
+    font-size: 0.6rem;
+    color: var(--gray-500);
+    position: absolute;
+    top: 2px;
+    left: 4px;
+  }
+  .birdie-cell.checked {
+    background: var(--birdie);
+    color: var(--white);
+    border-color: var(--birdie);
+  }
+  .birdie-cell.eagle {
+    background: var(--eagle);
+    color: var(--white);
+    border-color: var(--eagle);
+  }
+  .birdie-cell .score-val { font-weight: bold; font-size: 0.9rem; }
+
+  /* Leaderboard */
+  .leaderboard { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  .leaderboard th {
+    background: var(--green-dark);
+    color: var(--white);
+    padding: 10px 8px;
+    text-align: left;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .leaderboard th.center { text-align: center; }
+  .leaderboard td { padding: 10px 8px; border-bottom: 1px solid var(--gray-200); }
+  .leaderboard td.center { text-align: center; }
+  .leaderboard tr:nth-child(even) { background: var(--gray-50); }
+  .leaderboard .rank-1 { background: var(--gold-light) !important; }
+  .leaderboard .rank-1 td:first-child { font-weight: bold; color: var(--gold); }
+  .leaderboard .rank { font-weight: bold; color: var(--green-mid); width: 30px; text-align: center; }
+  .leaderboard .money { color: var(--green-mid); font-weight: bold; }
+  .progress-bar {
+    width: 100%;
+    height: 6px;
+    background: var(--gray-200);
+    border-radius: 3px;
+    overflow: hidden;
+    margin-top: 4px;
+  }
+  .progress-fill {
+    height: 100%;
+    background: var(--birdie);
+    border-radius: 3px;
+    transition: width 0.3s;
+  }
+
+  /* Forms */
+  .form-group { margin-bottom: 14px; }
+  .form-group label {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--gray-600);
+    margin-bottom: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--gray-300);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    background: var(--white);
+  }
+  .form-group input:focus, .form-group select:focus {
+    outline: none;
+    border-color: var(--green-mid);
+    box-shadow: 0 0 0 2px rgba(45,95,63,0.15);
+  }
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    letter-spacing: 0.5px;
+  }
+  .btn-primary {
+    background: var(--green-mid);
+    color: var(--white);
+  }
+  .btn-primary:hover { background: var(--green-dark); }
+  .btn-secondary {
+    background: var(--gray-200);
+    color: var(--gray-700);
+  }
+  .btn-secondary:hover { background: var(--gray-300); }
+  .btn-danger {
+    background: var(--red);
+    color: var(--white);
+  }
+  .btn-gold {
+    background: var(--gold);
+    color: var(--green-dark);
+    font-weight: bold;
+  }
+  .btn-sm { padding: 6px 12px; font-size: 0.75rem; }
+  .btn-block { width: 100%; }
+
+  /* Score Entry Grid */
+  .score-entry-grid {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 4px;
+    margin-bottom: 12px;
+  }
+  .score-entry-cell {
+    text-align: center;
+  }
+  .score-entry-cell .hole-label {
+    font-size: 0.65rem;
+    color: var(--gray-500);
+    margin-bottom: 2px;
+  }
+  .score-entry-cell .par-label {
+    font-size: 0.6rem;
+    color: var(--gray-400);
+    margin-bottom: 2px;
+  }
+  .score-entry-cell input {
+    width: 100%;
+    padding: 6px 2px;
+    text-align: center;
+    border: 1px solid var(--gray-300);
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-family: inherit;
+  }
+  .score-entry-cell input:focus {
+    outline: none;
+    border-color: var(--green-mid);
+    background: var(--green-pale);
+  }
+  .score-entry-cell input.birdie { background: #d4edda; border-color: var(--birdie); }
+  .score-entry-cell input.eagle { background: #ffeaa7; border-color: var(--eagle); }
+  .score-entry-cell input.bogey { background: #fde8e8; border-color: var(--red); }
+
+  /* Snip/KP entry */
+  .round-entry-hole {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--gray-100);
+    gap: 8px;
+  }
+  .round-entry-hole .hole-info {
+    min-width: 70px;
+    font-size: 0.85rem;
+  }
+  .round-entry-hole .hole-info small { color: var(--gray-500); }
+  .round-entry-hole select {
+    flex: 1;
+    padding: 6px 8px;
+    border: 1px solid var(--gray-300);
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.85rem;
+  }
+  .tag {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+  }
+  .tag-snip { background: #d4edda; color: #155724; }
+  .tag-kp { background: #cce5ff; color: #004085; }
+  .tag-birdie { background: #d4edda; color: var(--birdie); }
+  .tag-eagle { background: #ffeaa7; color: #856404; }
+
+  /* Tabs within pages */
+  .sub-tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+  .sub-tab {
+    padding: 8px 16px;
+    background: var(--gray-200);
+    border: none;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .sub-tab.active {
+    background: var(--green-mid);
+    color: var(--white);
+  }
+
+  /* Pot info */
+  .pot-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .pot-box {
+    background: var(--green-pale);
+    border: 1px solid var(--birdie);
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+  }
+  .pot-box .label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--gray-600);
+  }
+  .pot-box .amount {
+    font-size: 1.4rem;
+    color: var(--green-dark);
+    font-weight: bold;
+    margin-top: 4px;
+  }
+
+  /* Player selector chips */
+  .player-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .player-chip {
+    padding: 6px 12px;
+    border: 1px solid var(--gray-300);
+    border-radius: 20px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: var(--white);
+  }
+  .player-chip.selected {
+    background: var(--green-mid);
+    color: var(--white);
+    border-color: var(--green-mid);
+  }
+
+  /* Admin lock */
+  .admin-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    background: var(--gold-light);
+    border-radius: 6px;
+    margin-bottom: 12px;
+    font-size: 0.8rem;
+  }
+  .admin-bar .lock-icon { cursor: pointer; font-size: 1.1rem; }
+
+  /* Toast notification */
+  .toast {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--green-dark);
+    color: var(--white);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    z-index: 1000;
+    transition: transform 0.3s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  }
+  .toast.show { transform: translateX(-50%) translateY(0); }
+
+  /* Responsive */
+  @media (max-width: 500px) {
+    .header h1 { font-size: 1.2rem; }
+    .form-row { grid-template-columns: 1fr; }
+    .pot-info { grid-template-columns: 1fr; }
+    .card { padding: 14px; }
+  }
+
+  /* Player select dropdown for birdie card */
+  .player-select-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .player-select-bar select {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid var(--gray-300);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.9rem;
+  }
+
+  /* Empty state */
+  .empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--gray-500);
+  }
+  .empty-state .icon { font-size: 2rem; margin-bottom: 8px; }
+  .empty-state p { font-size: 0.9rem; }
+
+  /* Round history */
+  .round-item {
+    padding: 12px;
+    border-bottom: 1px solid var(--gray-100);
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .round-item:hover { background: var(--gray-50); }
+  .round-item .round-date { font-weight: bold; color: var(--green-dark); }
+  .round-item .round-meta { font-size: 0.8rem; color: var(--gray-500); margin-top: 2px; }
+  .round-item .round-tags { margin-top: 6px; display: flex; gap: 4px; flex-wrap: wrap; }
+
+  .delete-btn {
+    background: none;
+    border: none;
+    color: var(--gray-400);
+    cursor: pointer;
+    font-size: 0.8rem;
+    padding: 2px 6px;
+  }
+  .delete-btn:hover { color: var(--red); }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Canyon Meadows Snips</h1>
+  <div class="subtitle">Golf Group Tracker</div>
+</div>
+
+<nav class="nav">
+  <button class="active" onclick="showPage(&#39;course&#39;)">Course</button>
+  <button onclick="showPage(&#39;masters&#39;)">The Masters</button>
+  <button onclick="showPage(&#39;snips&#39;)">Snips &amp; KPs</button>
+  <button onclick="showAdminPage()">Admin</button>
+</nav>
+
+<div id="page-course" class="page active">
+    <div class="card">
+      <h2>Canyon Meadows Golf &amp; Country Club</h2>
+      <p style="font-size:0.85rem;color:var(--gray-600);margin-bottom:4px;">Calgary, AB</p>
+      <p style="font-size:0.8rem;color:var(--gray-500);margin-bottom:16px;">
+        Par 72 • 7028 yards • Black tees (Grey on 2, 7, 13, 17, 18)
+      </p>
+
+      <h3>Front 9</h3>
+      <table class="course-table">
+        <thead><tr><th>Hole</th><th>Par</th><th>Yards</th><th>Tee</th><th>HCP</th></tr></thead>
+        <tbody>
+          <tr><td><strong>1</strong></td><td class="par5">5</td><td>509</td><td><span class="tee-black">Black</span></td><td>17</td></tr><tr><td><strong>2</strong></td><td class="">4</td><td>421</td><td><span class="tee-grey">Grey</span></td><td>3</td></tr><tr><td><strong>3</strong></td><td class="">4</td><td>371</td><td><span class="tee-black">Black</span></td><td>11</td></tr><tr><td><strong>4</strong></td><td class="par5">5</td><td>600</td><td><span class="tee-black">Black</span></td><td>9</td></tr><tr><td><strong>5</strong></td><td class="par3">3</td><td>178</td><td><span class="tee-black">Black</span></td><td>15</td></tr><tr><td><strong>6</strong></td><td class="">4</td><td>384</td><td><span class="tee-black">Black</span></td><td>7</td></tr><tr><td><strong>7</strong></td><td class="">4</td><td>438</td><td><span class="tee-grey">Grey</span></td><td>1</td></tr><tr><td><strong>8</strong></td><td class="">4</td><td>440</td><td><span class="tee-black">Black</span></td><td>5</td></tr><tr><td><strong>9</strong></td><td class="par3">3</td><td>205</td><td><span class="tee-black">Black</span></td><td>13</td></tr>
+          <tr class="out-in"><td><strong>OUT</strong></td><td>36</td><td>3546</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:16px;">Back 9</h3>
+      <table class="course-table">
+        <thead><tr><th>Hole</th><th>Par</th><th>Yards</th><th>Tee</th><th>HCP</th></tr></thead>
+        <tbody>
+          <tr><td><strong>10</strong></td><td class="">4</td><td>420</td><td><span class="tee-black">Black</span></td><td>10</td></tr><tr><td><strong>11</strong></td><td class="par5">5</td><td>532</td><td><span class="tee-black">Black</span></td><td>18</td></tr><tr><td><strong>12</strong></td><td class="par3">3</td><td>206</td><td><span class="tee-black">Black</span></td><td>6</td></tr><tr><td><strong>13</strong></td><td class="">4</td><td>426</td><td><span class="tee-grey">Grey</span></td><td>4</td></tr><tr><td><strong>14</strong></td><td class="par3">3</td><td>157</td><td><span class="tee-black">Black</span></td><td>16</td></tr><tr><td><strong>15</strong></td><td class="par5">5</td><td>523</td><td><span class="tee-black">Black</span></td><td>14</td></tr><tr><td><strong>16</strong></td><td class="par3">3</td><td>210</td><td><span class="tee-black">Black</span></td><td>8</td></tr><tr><td><strong>17</strong></td><td class="">4</td><td>457</td><td><span class="tee-grey">Grey</span></td><td>2</td></tr><tr><td><strong>18</strong></td><td class="par5">5</td><td>551</td><td><span class="tee-grey">Grey</span></td><td>12</td></tr>
+          <tr class="out-in"><td><strong>IN</strong></td><td>36</td><td>3482</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+
+      <div style="margin-top:12px;padding:12px;background:var(--gray-50);border-radius:6px;">
+        <strong style="color:var(--green-dark);">Total:</strong> Par 72 • 7028 yards
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Par 3s (KP Holes)</h2>
+      <p style="font-size:0.85rem;color:var(--gray-500);margin-bottom:12px;">Closest to the Pin on Snips &amp; KPs weekends</p>
+      <div style="display:flex;align-items:center;padding:8px 0;border-bottom:1px solid var(--gray-100);">
+          <span style="background:var(--blue);color:white;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:0.85rem;margin-right:12px;">5</span>
+          <span style="font-size:0.9rem;">Par 3 • 178 yards</span>
+        </div><div style="display:flex;align-items:center;padding:8px 0;border-bottom:1px solid var(--gray-100);">
+          <span style="background:var(--blue);color:white;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:0.85rem;margin-right:12px;">9</span>
+          <span style="font-size:0.9rem;">Par 3 • 205 yards</span>
+        </div><div style="display:flex;align-items:center;padding:8px 0;border-bottom:1px solid var(--gray-100);">
+          <span style="background:var(--blue);color:white;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:0.85rem;margin-right:12px;">12</span>
+          <span style="font-size:0.9rem;">Par 3 • 206 yards</span>
+        </div><div style="display:flex;align-items:center;padding:8px 0;border-bottom:1px solid var(--gray-100);">
+          <span style="background:var(--blue);color:white;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:0.85rem;margin-right:12px;">14</span>
+          <span style="font-size:0.9rem;">Par 3 • 157 yards</span>
+        </div><div style="display:flex;align-items:center;padding:8px 0;border-bottom:1px solid var(--gray-100);">
+          <span style="background:var(--blue);color:white;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:0.85rem;margin-right:12px;">16</span>
+          <span style="font-size:0.9rem;">Par 3 • 210 yards</span>
+        </div>
+    </div>
+  </div>
+<div id="page-masters" class="page"></div>
+<div id="page-snips" class="page"></div>
+<div id="page-admin" class="page"></div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+// ===== DATA =====
+const COURSE = {
+  name: "Canyon Meadows Golf & Country Club",
+  city: "Calgary, AB",
+  par: 72,
+  holes: [
+    { num: 1,  par: 5, black: 509, grey: 481, tee: 'black' },
+    { num: 2,  par: 4, black: 440, grey: 421, tee: 'grey' },
+    { num: 3,  par: 4, black: 371, grey: 371, tee: 'black' },
+    { num: 4,  par: 5, black: 600, grey: 577, tee: 'black' },
+    { num: 5,  par: 3, black: 178, grey: 169, tee: 'black' },
+    { num: 6,  par: 4, black: 384, grey: 375, tee: 'black' },
+    { num: 7,  par: 4, black: 469, grey: 438, tee: 'grey' },
+    { num: 8,  par: 4, black: 440, grey: 414, tee: 'black' },
+    { num: 9,  par: 3, black: 205, grey: 180, tee: 'black' },
+    { num: 10, par: 4, black: 420, grey: 399, tee: 'black' },
+    { num: 11, par: 5, black: 532, grey: 524, tee: 'black' },
+    { num: 12, par: 3, black: 206, grey: 185, tee: 'black' },
+    { num: 13, par: 4, black: 454, grey: 426, tee: 'grey' },
+    { num: 14, par: 3, black: 157, grey: 157, tee: 'black' },
+    { num: 15, par: 5, black: 523, grey: 507, tee: 'black' },
+    { num: 16, par: 3, black: 210, grey: 186, tee: 'black' },
+    { num: 17, par: 4, black: 480, grey: 457, tee: 'grey' },
+    { num: 18, par: 5, black: 585, grey: 551, tee: 'grey' }
+  ]
+};
+
+const PAR3_HOLES = COURSE.holes.filter(h => h.par === 3).map(h => h.num);
+
+// ===== STATE (localStorage) =====
+function loadState() {
+  try {
+    return JSON.parse(localStorage.getItem('cmsnips_data')) || getDefaultState();
+  } catch { return getDefaultState(); }
+}
+
+function getDefaultState() {
+  return {
+    players: [],
+    mastersEntrants: [],
+    mastersBuyIn: 50,
+    mastersScores: [],    // {id, playerId, date, witnesses: [str,str], scores: [18 ints]}
+    snipsRounds: [],      // {id, date, players: [ids], kps: [{hole, playerId}], snips: [{hole, playerId}], potPerPlayer: 10, payouts: {}}
+    adminPin: '1234'
+  };
+}
+
+let state = loadState();
+
+function saveState() {
+  localStorage.setItem('cmsnips_data', JSON.stringify(state));
+}
+
+function genId() { return Date.now().toString(36) + Math.random().toString(36).slice(2,6); }
+
+let adminUnlocked = false;
+
+function requireAdmin(callback) {
+  if (adminUnlocked) { callback(); return; }
+  const pin = prompt('Enter admin PIN to continue:');
+  if (pin === state.adminPin) {
+    adminUnlocked = true;
+    callback();
+  } else if (pin !== null) {
+    toast('Incorrect PIN');
+  }
+}
+
+function showAdminPage() {
+  if (adminUnlocked) { showPage('admin'); return; }
+  const pin = prompt('Enter admin PIN:');
+  if (pin === state.adminPin) {
+    adminUnlocked = true;
+    showPage('admin');
+  } else if (pin !== null) {
+    toast('Incorrect PIN');
+  }
+}
+
+// ===== NAVIGATION =====
+function showPage(page) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav button').forEach(b => b.classList.remove('active'));
+  document.getElementById('page-' + page).classList.add('active');
+  document.querySelectorAll('.nav button').forEach(b => {
+    if (b.textContent.toLowerCase().includes(page === 'masters' ? 'masters' : page === 'snips' ? 'snips' : page)) b.classList.add('active');
+  });
+  renderPage(page);
+}
+
+function renderPage(page) {
+  const el = document.getElementById('page-' + page);
+  switch(page) {
+    case 'course': el.innerHTML = renderCourse(); break;
+    case 'masters': el.innerHTML = renderMasters(); break;
+    case 'snips': el.innerHTML = renderSnips(); break;
+    case 'admin': el.innerHTML = renderAdmin(); break;
+  }
+}
+
+function toast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2500);
+}
+
+// ===== COURSE PAGE =====
+function renderCourse() {
+  const front = COURSE.holes.slice(0,9);
+  const back = COURSE.holes.slice(9);
+  const frontPar = front.reduce((s,h) => s+h.par, 0);
+  const backPar = back.reduce((s,h) => s+h.par, 0);
+  const frontYd = front.reduce((s,h) => s + (h.tee === 'grey' ? h.grey : h.black), 0);
+  const backYd = back.reduce((s,h) => s + (h.tee === 'grey' ? h.grey : h.black), 0);
+
+  return `
+    <div class="card">
+      <h2>${COURSE.name}</h2>
+      <p style="font-size:0.85rem;color:var(--gray-600);margin-bottom:4px;">${COURSE.city}</p>
+      <p style="font-size:0.8rem;color:var(--gray-500);margin-bottom:16px;">
+        Par ${COURSE.par} &bull; ${frontYd + backYd} yards &bull; Black tees (Grey on 2, 7, 13, 17, 18)
+      </p>
+
+      <h3>Front 9</h3>
+      <table class="course-table">
+        <thead><tr><th>Hole</th><th>Par</th><th>Yards</th><th>Tee</th><th>HCP</th></tr></thead>
+        <tbody>
+          ${front.map(h => {
+            const yd = h.tee === 'grey' ? h.grey : h.black;
+            const parClass = h.par === 3 ? 'par3' : h.par === 5 ? 'par5' : '';
+            const teeTag = h.tee === 'grey' ? '<span class="tee-grey">Grey</span>' : '<span class="tee-black">Black</span>';
+            return `<tr><td><strong>${h.num}</strong></td><td class="${parClass}">${h.par}</td><td>${yd}</td><td>${teeTag}</td><td>${getMensHcp(h.num)}</td></tr>`;
+          }).join('')}
+          <tr class="out-in"><td><strong>OUT</strong></td><td>${frontPar}</td><td>${frontYd}</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:16px;">Back 9</h3>
+      <table class="course-table">
+        <thead><tr><th>Hole</th><th>Par</th><th>Yards</th><th>Tee</th><th>HCP</th></tr></thead>
+        <tbody>
+          ${back.map(h => {
+            const yd = h.tee === 'grey' ? h.grey : h.black;
+            const parClass = h.par === 3 ? 'par3' : h.par === 5 ? 'par5' : '';
+            const teeTag = h.tee === 'grey' ? '<span class="tee-grey">Grey</span>' : '<span class="tee-black">Black</span>';
+            return `<tr><td><strong>${h.num}</strong></td><td class="${parClass}">${h.par}</td><td>${yd}</td><td>${teeTag}</td><td>${getMensHcp(h.num)}</td></tr>`;
+          }).join('')}
+          <tr class="out-in"><td><strong>IN</strong></td><td>${backPar}</td><td>${backYd}</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+
+      <div style="margin-top:12px;padding:12px;background:var(--gray-50);border-radius:6px;">
+        <strong style="color:var(--green-dark);">Total:</strong> Par ${COURSE.par} &bull; ${frontYd + backYd} yards
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Par 3s (KP Holes)</h2>
+      <p style="font-size:0.85rem;color:var(--gray-500);margin-bottom:12px;">Closest to the Pin on Snips & KPs weekends</p>
+      ${PAR3_HOLES.map(num => {
+        const h = COURSE.holes[num-1];
+        const yd = h.tee === 'grey' ? h.grey : h.black;
+        return `<div style="display:flex;align-items:center;padding:8px 0;border-bottom:1px solid var(--gray-100);">
+          <span style="background:var(--blue);color:white;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:0.85rem;margin-right:12px;">${num}</span>
+          <span style="font-size:0.9rem;">Par 3 &bull; ${yd} yards</span>
+        </div>`;
+      }).join('')}
+    </div>
+  `;
+}
+
+function getMensHcp(holeNum) {
+  const hcps = {1:17,2:3,3:11,4:9,5:15,6:7,7:1,8:5,9:13,10:10,11:18,12:6,13:4,14:16,15:14,16:8,17:2,18:12};
+  return hcps[holeNum] || '';
+}
+
+// ===== MASTERS PAGE =====
+let mastersSubTab = 'leaderboard';
+
+function renderMasters() {
+  const entrants = state.mastersEntrants.map(id => state.players.find(p => p.id === id)).filter(Boolean);
+  const pot = entrants.length * state.mastersBuyIn;
+
+  return `
+    <div class="pot-info">
+      <div class="pot-box">
+        <div class="label">Total Pot</div>
+        <div class="amount">$${pot}</div>
+      </div>
+      <div class="pot-box">
+        <div class="label">Entrants</div>
+        <div class="amount">${entrants.length}</div>
+      </div>
+    </div>
+
+    <div class="sub-tabs">
+      <button class="sub-tab ${mastersSubTab==='leaderboard'?'active':''}" onclick="mastersSubTab='leaderboard';renderPage('masters')">Leaderboard</button>
+      <button class="sub-tab ${mastersSubTab==='birdie-cards'?'active':''}" onclick="mastersSubTab='birdie-cards';renderPage('masters')">Birdie Cards</button>
+      <button class="sub-tab ${mastersSubTab==='enter-score'?'active':''}" onclick="requireAdmin(function(){mastersSubTab='enter-score';renderPage('masters');})">Enter Score</button>
+      <button class="sub-tab ${mastersSubTab==='history'?'active':''}" onclick="mastersSubTab='history';renderPage('masters')">History</button>
+    </div>
+
+    ${mastersSubTab === 'leaderboard' ? renderMastersLeaderboard(entrants) : ''}
+    ${mastersSubTab === 'birdie-cards' ? renderBirdieCards(entrants) : ''}
+    ${mastersSubTab === 'enter-score' ? renderMastersScoreEntry() : ''}
+    ${mastersSubTab === 'history' ? renderMastersHistory() : ''}
+  `;
+}
+
+function renderBirdieCards(entrants) {
+  if (entrants.length === 0) return '<div class="card"><div class="empty-state"><div class="icon">&#9971;</div><p>No entrants yet. Add players in Admin and enter them in The Masters.</p></div></div>';
+
+  // Sort by holes completed descending
+  const sorted = entrants.map(player => {
+    const { card: birdies } = getMastersBirdieCard(player.id);
+    const count = birdies.filter(Boolean).length;
+    return { player, birdies, count };
+  }).sort((a,b) => b.count - a.count);
+
+  return `
+    <div class="card">
+      <h2>Holes Completed</h2>
+      <p style="font-size:0.8rem;color:var(--gray-500);margin-bottom:16px;">Birdie or better on each hole &mdash; first to fill all 18 wins half the pot</p>
+      ${sorted.map((d, rank) => {
+        return `
+          <div style="display:flex;align-items:center;padding:10px 0;border-bottom:1px solid var(--gray-100);gap:10px;">
+            <span style="min-width:24px;font-weight:bold;color:${rank===0?'var(--gold)':'var(--gray-500)'};font-size:0.85rem;">${rank+1}</span>
+            <div style="min-width:70px;font-weight:bold;color:var(--green-dark);font-size:0.9rem;">${d.player.name}</div>
+            <div style="display:flex;gap:3px;flex-wrap:wrap;flex:1;">
+              ${d.birdies.map((b, i) => {
+                if (b === 'eagle' || b === 'dbl_eagle') {
+                  // Green dot with outer ring for eagle+
+                  return '<span style="width:16px;height:16px;border-radius:50%;background:var(--birdie);display:inline-block;box-shadow:0 0 0 3px rgba(39,174,96,0.35);"></span>';
+                } else if (b === 'birdie') {
+                  // Solid green dot for birdie
+                  return '<span style="width:16px;height:16px;border-radius:50%;background:var(--birdie);display:inline-block;"></span>';
+                } else {
+                  // White/empty dot
+                  return '<span style="width:16px;height:16px;border-radius:50%;background:var(--white);border:2px solid var(--gray-300);display:inline-block;"></span>';
+                }
+              }).join('')}
+            </div>
+            <span style="min-width:36px;text-align:right;font-size:0.8rem;color:var(--gray-500);">${d.count}/18</span>
+          </div>
+        `;
+      }).join('')}
+    </div>
+
+    <div class="card" style="margin-top:4px;">
+      <div style="display:flex;gap:16px;align-items:center;font-size:0.75rem;color:var(--gray-500);">
+        <span style="display:flex;align-items:center;gap:4px;"><span style="width:12px;height:12px;border-radius:50%;background:var(--birdie);display:inline-block;"></span> Birdie</span>
+        <span style="display:flex;align-items:center;gap:4px;"><span style="width:12px;height:12px;border-radius:50%;background:var(--birdie);display:inline-block;box-shadow:0 0 0 2px rgba(39,174,96,0.35);"></span> Eagle+</span>
+        <span style="display:flex;align-items:center;gap:4px;"><span style="width:12px;height:12px;border-radius:50%;background:var(--white);border:2px solid var(--gray-300);display:inline-block;"></span> Not yet</span>
+      </div>
+    </div>
+  `;
+}
+
+function getMastersBirdieCard(playerId) {
+  // Returns array of 18 values: null (no birdie yet), 'birdie', 'eagle', or 'dbl_eagle'
+  const card = new Array(18).fill(null);
+  const bestScores = new Array(18).fill(null); // track actual best score per hole
+  state.mastersScores
+    .filter(s => s.playerId === playerId)
+    .forEach(round => {
+      round.scores.forEach((score, i) => {
+        if (score > 0) {
+          const par = COURSE.holes[i].par;
+          const diff = score - par;
+          if (diff < 0) {
+            // Under par — track it
+            if (bestScores[i] === null || score < bestScores[i]) {
+              bestScores[i] = score;
+            }
+            if (diff <= -3) card[i] = 'dbl_eagle';
+            else if (diff <= -2 && card[i] !== 'dbl_eagle') card[i] = 'eagle';
+            else if (diff <= -1 && !card[i]) card[i] = 'birdie';
+          }
+        }
+      });
+    });
+  return { card, bestScores };
+}
+
+function getMastersUnderPar(playerId) {
+  // Calculate total strokes under par across all birdie-card holes
+  const { card, bestScores } = getMastersBirdieCard(playerId);
+  let totalUnder = 0;
+  for (let i = 0; i < 18; i++) {
+    if (bestScores[i] !== null && bestScores[i] < COURSE.holes[i].par) {
+      totalUnder += (COURSE.holes[i].par - bestScores[i]);
+    }
+  }
+  return totalUnder;
+}
+
+function renderMastersLeaderboard(entrants) {
+  if (entrants.length === 0) return '<div class="card"><div class="empty-state"><div class="icon">&#127942;</div><p>No entrants yet.</p></div></div>';
+
+  // Birdie card race — scored by total under par
+  const cardProgress = entrants.map(p => {
+    const { card: birdies } = getMastersBirdieCard(p.id);
+    const holesCompleted = birdies.filter(Boolean).length;
+    const underPar = getMastersUnderPar(p.id);
+    return { player: p, holesCompleted, underPar };
+  }).sort((a,b) => b.underPar - a.underPar);
+
+  // Cumulative strokes
+  const strokesData = entrants.map(p => {
+    const rounds = state.mastersScores.filter(s => s.playerId === p.id);
+    const totalStrokes = rounds.reduce((sum, r) => sum + r.scores.reduce((s,v) => s + (v||0), 0), 0);
+    const totalHoles = rounds.reduce((sum, r) => sum + r.scores.filter(v => v > 0).length, 0);
+    return { player: p, rounds: rounds.length, totalStrokes, totalHoles };
+  }).filter(d => d.rounds > 0).sort((a,b) => a.totalStrokes - b.totalStrokes);
+
+  return `
+    <div class="card">
+      <h2>Birdie Card Race</h2>
+      <p style="font-size:0.8rem;color:var(--gray-500);margin-bottom:12px;">Total strokes under par across best score on each hole &mdash; first to complete all 18 wins half the pot</p>
+      <table class="leaderboard">
+        <thead><tr><th>#</th><th>Player</th><th class="center">Under Par</th><th class="center">Holes</th></tr></thead>
+        <tbody>
+          ${cardProgress.map((d,i) => `
+            <tr class="${i===0?'rank-1':''}">
+              <td class="rank">${i+1}</td>
+              <td>${d.player.name}</td>
+              <td class="center"><strong>${d.underPar > 0 ? '-' + d.underPar : '0'}</strong></td>
+              <td class="center" style="color:var(--gray-500);">${d.holesCompleted}/18</td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Lowest Cumulative Strokes</h2>
+      <p style="font-size:0.8rem;color:var(--gray-500);margin-bottom:12px;">Lowest total at year end wins half the pot</p>
+      ${strokesData.length === 0 ? '<div class="empty-state"><p>No rounds entered yet</p></div>' : `
+        <table class="leaderboard">
+          <thead><tr><th>#</th><th>Player</th><th class="center">Rounds</th><th class="center">Total</th><th class="center">Avg</th></tr></thead>
+          <tbody>
+            ${strokesData.map((d,i) => `
+              <tr class="${i===0?'rank-1':''}">
+                <td class="rank">${i+1}</td>
+                <td>${d.player.name}</td>
+                <td class="center">${d.rounds}</td>
+                <td class="center"><strong>${d.totalStrokes}</strong></td>
+                <td class="center">${d.rounds > 0 ? (d.totalStrokes / d.rounds).toFixed(1) : '-'}</td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      `}
+    </div>
+  `;
+}
+
+function renderMastersScoreEntry() {
+  const entrants = state.mastersEntrants.map(id => state.players.find(p => p.id === id)).filter(Boolean);
+  if (entrants.length === 0) return '<div class="card"><div class="empty-state"><div class="icon">&#9998;</div><p>No entrants. Add players and enter them in The Masters via Admin.</p></div></div>';
+
+  return `
+    <div class="card">
+      <h2>Enter Round Score</h2>
+      <form onsubmit="submitMastersScore(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Player</label>
+            <select id="ms-player" required>
+              <option value="">Select player...</option>
+              ${entrants.map(p => `<option value="${p.id}">${p.name}</option>`).join('')}
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Date</label>
+            <input type="date" id="ms-date" required value="${new Date().toISOString().slice(0,10)}">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Witness 1</label>
+            <input type="text" id="ms-w1" required placeholder="Name">
+          </div>
+          <div class="form-group">
+            <label>Witness 2</label>
+            <input type="text" id="ms-w2" required placeholder="Name">
+          </div>
+        </div>
+
+        <h3 style="margin:16px 0 8px;">Front 9</h3>
+        <div class="score-entry-grid">
+          ${COURSE.holes.slice(0,9).map((h,i) => `
+            <div class="score-entry-cell">
+              <div class="hole-label">#${h.num}</div>
+              <div class="par-label">Par ${h.par}</div>
+              <input type="number" min="1" max="15" id="ms-h${i}" oninput="colorScoreInput(this,${h.par})" placeholder="-">
+            </div>
+          `).join('')}
+        </div>
+
+        <h3 style="margin:16px 0 8px;">Back 9</h3>
+        <div class="score-entry-grid">
+          ${COURSE.holes.slice(9).map((h,i) => `
+            <div class="score-entry-cell">
+              <div class="hole-label">#${h.num}</div>
+              <div class="par-label">Par ${h.par}</div>
+              <input type="number" min="1" max="15" id="ms-h${i+9}" oninput="colorScoreInput(this,${h.par})" placeholder="-">
+            </div>
+          `).join('')}
+        </div>
+
+        <div id="ms-total" style="text-align:center;font-size:1.1rem;color:var(--green-dark);font-weight:bold;margin:12px 0;"></div>
+
+        <button type="submit" class="btn btn-primary btn-block">Submit Score</button>
+      </form>
+    </div>
+  `;
+}
+
+function colorScoreInput(input, par) {
+  input.classList.remove('birdie','eagle','bogey');
+  const v = parseInt(input.value);
+  if (!v) return;
+  if (v <= par - 2) input.classList.add('eagle');
+  else if (v < par) input.classList.add('birdie');
+  else if (v > par) input.classList.add('bogey');
+
+  // Update total
+  let total = 0, count = 0;
+  for (let i = 0; i < 18; i++) {
+    const el = document.getElementById('ms-h'+i);
+    if (el) { const val = parseInt(el.value); if (val) { total += val; count++; } }
+  }
+  const totalEl = document.getElementById('ms-total');
+  if (totalEl && count > 0) {
+    const diff = total - COURSE.par;
+    totalEl.textContent = `Total: ${total} (${diff >= 0 ? '+' : ''}${diff}) — ${count}/18 holes`;
+  }
+}
+
+function submitMastersScore(e) {
+  e.preventDefault();
+  const playerId = document.getElementById('ms-player').value;
+  const date = document.getElementById('ms-date').value;
+  const w1 = document.getElementById('ms-w1').value;
+  const w2 = document.getElementById('ms-w2').value;
+  const scores = [];
+  for (let i = 0; i < 18; i++) {
+    scores.push(parseInt(document.getElementById('ms-h'+i).value) || 0);
+  }
+  if (scores.filter(s => s > 0).length === 0) { toast('Enter at least one hole score'); return; }
+
+  state.mastersScores.push({ id: genId(), playerId, date, witnesses: [w1, w2], scores });
+  saveState();
+  toast('Score submitted!');
+  mastersSubTab = 'birdie-cards';
+  renderPage('masters');
+}
+
+function renderMastersHistory() {
+  const rounds = [...state.mastersScores].sort((a,b) => b.date.localeCompare(a.date));
+  if (rounds.length === 0) return '<div class="card"><div class="empty-state"><div class="icon">&#128203;</div><p>No rounds recorded yet</p></div></div>';
+
+  return `
+    <div class="card">
+      <h2>Round History</h2>
+      ${rounds.map(r => {
+        const player = state.players.find(p => p.id === r.playerId);
+        const total = r.scores.reduce((s,v) => s + (v||0), 0);
+        const holes = r.scores.filter(v => v > 0).length;
+        const birdies = r.scores.filter((s,i) => s > 0 && s < COURSE.holes[i].par).length;
+        const eagles = r.scores.filter((s,i) => s > 0 && s <= COURSE.holes[i].par - 2).length;
+        return `
+          <div class="round-item">
+            <div style="display:flex;justify-content:space-between;align-items:start;">
+              <div>
+                <span class="round-date">${player ? player.name : 'Unknown'}</span>
+                <div class="round-meta">${formatDate(r.date)} &bull; ${holes} holes &bull; Total: ${total} &bull; Witnesses: ${r.witnesses.join(', ')}</div>
+                <div class="round-tags">
+                  ${birdies > 0 ? `<span class="tag tag-birdie">${birdies} birdie${birdies>1?'s':''}</span>` : ''}
+                  ${eagles > 0 ? `<span class="tag tag-eagle">${eagles} eagle${eagles>1?'s':''}</span>` : ''}
+                </div>
+              </div>
+              <button class="delete-btn" onclick="deleteMastersRound('${r.id}')" title="Delete">&#10005;</button>
+            </div>
+          </div>
+        `;
+      }).join('')}
+    </div>
+  `;
+}
+
+function deleteMastersRound(id) {
+  if (!confirm('Delete this round?')) return;
+  state.mastersScores = state.mastersScores.filter(r => r.id !== id);
+  saveState();
+  renderPage('masters');
+  toast('Round deleted');
+}
+
+// ===== SNIPS & KPS PAGE =====
+let snipsSubTab = 'leaderboard';
+
+function renderSnips() {
+  return `
+    <div class="sub-tabs">
+      <button class="sub-tab ${snipsSubTab==='leaderboard'?'active':''}" onclick="snipsSubTab='leaderboard';renderPage('snips')">Leaderboard</button>
+      <button class="sub-tab ${snipsSubTab==='enter-round'?'active':''}" onclick="requireAdmin(function(){snipsSubTab='enter-round';renderPage('snips');})">Enter Round</button>
+      <button class="sub-tab ${snipsSubTab==='history'?'active':''}" onclick="snipsSubTab='history';renderPage('snips')">History</button>
+    </div>
+
+    ${snipsSubTab === 'leaderboard' ? renderSnipsLeaderboard() : ''}
+    ${snipsSubTab === 'enter-round' ? renderSnipsRoundEntry() : ''}
+    ${snipsSubTab === 'history' ? renderSnipsHistory() : ''}
+  `;
+}
+
+function renderSnipsLeaderboard() {
+  const stats = {};
+  state.snipsRounds.forEach(round => {
+    (round.snips || []).forEach(s => {
+      if (!stats[s.playerId]) stats[s.playerId] = { snips: 0, kps: 0, money: 0, rounds: 0 };
+      stats[s.playerId].snips++;
+    });
+    (round.kps || []).forEach(k => {
+      if (!stats[k.playerId]) stats[k.playerId] = { snips: 0, kps: 0, money: 0, rounds: 0 };
+      stats[k.playerId].kps++;
+    });
+    if (round.payouts) {
+      Object.entries(round.payouts).forEach(([pid, amt]) => {
+        if (!stats[pid]) stats[pid] = { snips: 0, kps: 0, money: 0, rounds: 0 };
+        stats[pid].money += amt;
+      });
+    }
+    (round.players || []).forEach(pid => {
+      if (!stats[pid]) stats[pid] = { snips: 0, kps: 0, money: 0, rounds: 0 };
+      stats[pid].rounds++;
+    });
+  });
+
+  const sorted = Object.entries(stats)
+    .map(([id, s]) => ({ player: state.players.find(p => p.id === id), ...s }))
+    .filter(d => d.player)
+    .sort((a,b) => (b.snips + b.kps) - (a.snips + a.kps));
+
+  const totalRounds = state.snipsRounds.length;
+
+  return `
+    <div class="pot-info">
+      <div class="pot-box">
+        <div class="label">Rounds Played</div>
+        <div class="amount">${totalRounds}</div>
+      </div>
+      <div class="pot-box">
+        <div class="label">Buy-in</div>
+        <div class="amount">$10/round</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Season Leaderboard</h2>
+      ${sorted.length === 0 ? '<div class="empty-state"><p>No rounds recorded yet</p></div>' : `
+        <table class="leaderboard">
+          <thead><tr><th>#</th><th>Player</th><th class="center">Snips</th><th class="center">KPs</th><th class="center">Total</th><th class="center">Winnings</th></tr></thead>
+          <tbody>
+            ${sorted.map((d,i) => `
+              <tr class="${i===0?'rank-1':''}">
+                <td class="rank">${i+1}</td>
+                <td>${d.player.name}</td>
+                <td class="center">${d.snips}</td>
+                <td class="center">${d.kps}</td>
+                <td class="center"><strong>${d.snips + d.kps}</strong></td>
+                <td class="center money">$${d.money.toFixed(0)}</td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      `}
+    </div>
+  `;
+}
+
+let snipsRoundPlayers = [];
+let snipsRoundKps = {};
+let snipsRoundSnips = {};
+
+function renderSnipsRoundEntry() {
+  const allPlayers = state.players;
+  if (allPlayers.length === 0) return '<div class="card"><div class="empty-state"><div class="icon">&#9971;</div><p>Add players in Admin first.</p></div></div>';
+
+  return `
+    <div class="card">
+      <h2>Record Weekend Round</h2>
+      <div class="form-group">
+        <label>Date</label>
+        <input type="date" id="sr-date" value="${new Date().toISOString().slice(0,10)}">
+      </div>
+
+      <div class="form-group">
+        <label>Players in Round (tap to select)</label>
+        <div class="player-chips">
+          ${allPlayers.map(p => `
+            <div class="player-chip ${snipsRoundPlayers.includes(p.id)?'selected':''}" onclick="toggleSnipsPlayer('${p.id}')">${p.name}</div>
+          `).join('')}
+        </div>
+      </div>
+
+      ${snipsRoundPlayers.length > 0 ? `
+        <h3>KPs (Par 3s)</h3>
+        <p style="font-size:0.8rem;color:var(--gray-500);margin-bottom:8px;">Closest to the pin</p>
+        ${PAR3_HOLES.map(num => `
+          <div class="round-entry-hole">
+            <div class="hole-info"><strong>Hole ${num}</strong><br><small>Par 3, ${COURSE.holes[num-1].tee === 'grey' ? COURSE.holes[num-1].grey : COURSE.holes[num-1].black}y</small></div>
+            <select onchange="snipsRoundKps[${num}]=this.value" id="sr-kp-${num}">
+              <option value="">No KP</option>
+              ${snipsRoundPlayers.map(id => {
+                const p = state.players.find(p => p.id === id);
+                return `<option value="${id}" ${snipsRoundKps[num]===id?'selected':''}>${p ? p.name : ''}</option>`;
+              }).join('')}
+            </select>
+          </div>
+        `).join('')}
+
+        <h3 style="margin-top:20px;">Snips (Solo Birdies)</h3>
+        <p style="font-size:0.8rem;color:var(--gray-500);margin-bottom:8px;">Birdie or better with no one else in the group also making birdie</p>
+        ${COURSE.holes.map(h => `
+          <div class="round-entry-hole">
+            <div class="hole-info"><strong>Hole ${h.num}</strong><br><small>Par ${h.par}</small></div>
+            <select onchange="snipsRoundSnips[${h.num}]=this.value" id="sr-snip-${h.num}">
+              <option value="">No snip</option>
+              ${snipsRoundPlayers.map(id => {
+                const p = state.players.find(p => p.id === id);
+                return `<option value="${id}" ${snipsRoundSnips[h.num]===id?'selected':''}>${p ? p.name : ''}</option>`;
+              }).join('')}
+            </select>
+          </div>
+        `).join('')}
+
+        <h3 style="margin-top:20px;">Payouts</h3>
+        <p style="font-size:0.8rem;color:var(--gray-500);margin-bottom:8px;">Enter how much each winner takes home</p>
+        <div id="sr-payouts">
+          ${getSnipsWinners().map(id => {
+            const p = state.players.find(p => p.id === id);
+            return `<div class="form-row" style="margin-bottom:8px;">
+              <div style="display:flex;align-items:center;font-size:0.9rem;">${p ? p.name : ''}</div>
+              <div><input type="number" min="0" step="1" id="sr-pay-${id}" placeholder="$0" style="padding:6px 8px;"></div>
+            </div>`;
+          }).join('')}
+          ${getSnipsWinners().length === 0 ? '<p style="color:var(--gray-400);font-size:0.85rem;">Select KPs and Snips above to see winners</p>' : ''}
+        </div>
+
+        <button class="btn btn-primary btn-block" style="margin-top:16px;" onclick="submitSnipsRound()">Save Round</button>
+      ` : '<p style="color:var(--gray-400);font-size:0.85rem;text-align:center;padding:20px;">Select players above to begin</p>'}
+    </div>
+  `;
+}
+
+function getSnipsWinners() {
+  const winners = new Set();
+  Object.values(snipsRoundKps).forEach(v => { if (v) winners.add(v); });
+  Object.values(snipsRoundSnips).forEach(v => { if (v) winners.add(v); });
+  return [...winners];
+}
+
+function toggleSnipsPlayer(id) {
+  const idx = snipsRoundPlayers.indexOf(id);
+  if (idx >= 0) snipsRoundPlayers.splice(idx, 1);
+  else snipsRoundPlayers.push(id);
+  renderPage('snips');
+}
+
+function submitSnipsRound() {
+  const date = document.getElementById('sr-date').value;
+  if (!date || snipsRoundPlayers.length === 0) { toast('Select a date and players'); return; }
+
+  const kps = [];
+  PAR3_HOLES.forEach(num => {
+    const val = snipsRoundKps[num];
+    if (val) kps.push({ hole: num, playerId: val });
+  });
+
+  const snips = [];
+  COURSE.holes.forEach(h => {
+    const val = snipsRoundSnips[h.num];
+    if (val) snips.push({ hole: h.num, playerId: val });
+  });
+
+  const payouts = {};
+  getSnipsWinners().forEach(id => {
+    const el = document.getElementById('sr-pay-' + id);
+    if (el && el.value) payouts[id] = parseFloat(el.value);
+  });
+
+  state.snipsRounds.push({
+    id: genId(),
+    date,
+    players: [...snipsRoundPlayers],
+    potPerPlayer: 10,
+    kps, snips, payouts
+  });
+  saveState();
+
+  snipsRoundPlayers = [];
+  snipsRoundKps = {};
+  snipsRoundSnips = {};
+  snipsSubTab = 'leaderboard';
+  renderPage('snips');
+  toast('Round saved!');
+}
+
+function renderSnipsHistory() {
+  const rounds = [...state.snipsRounds].sort((a,b) => b.date.localeCompare(a.date));
+  if (rounds.length === 0) return '<div class="card"><div class="empty-state"><div class="icon">&#128203;</div><p>No rounds recorded yet</p></div></div>';
+
+  return `<div class="card"><h2>Round History</h2>
+    ${rounds.map(r => {
+      const playerNames = (r.players||[]).map(id => { const p = state.players.find(p=>p.id===id); return p?p.name:'?'; }).join(', ');
+      return `
+        <div class="round-item">
+          <div style="display:flex;justify-content:space-between;align-items:start;">
+            <div>
+              <span class="round-date">${formatDate(r.date)}</span>
+              <div class="round-meta">${r.players.length} players: ${playerNames}</div>
+              <div class="round-tags">
+                ${(r.kps||[]).map(k => { const p = state.players.find(p=>p.id===k.playerId); return `<span class="tag tag-kp">KP #${k.hole}: ${p?p.name:'?'}</span>`; }).join('')}
+                ${(r.snips||[]).map(s => { const p = state.players.find(p=>p.id===s.playerId); return `<span class="tag tag-snip">Snip #${s.hole}: ${p?p.name:'?'}</span>`; }).join('')}
+              </div>
+              ${r.payouts && Object.keys(r.payouts).length > 0 ? `<div class="round-meta" style="margin-top:4px;">Payouts: ${Object.entries(r.payouts).map(([id,amt]) => { const p = state.players.find(p=>p.id===id); return `${p?p.name:'?'}: $${amt}`; }).join(', ')}</div>` : ''}
+            </div>
+            <button class="delete-btn" onclick="deleteSnipsRound('${r.id}')" title="Delete">&#10005;</button>
+          </div>
+        </div>
+      `;
+    }).join('')}
+  </div>`;
+}
+
+function deleteSnipsRound(id) {
+  if (!confirm('Delete this round?')) return;
+  state.snipsRounds = state.snipsRounds.filter(r => r.id !== id);
+  saveState();
+  renderPage('snips');
+  toast('Round deleted');
+}
+
+// ===== ADMIN PAGE =====
+function renderAdmin() {
+  return `
+    <div class="card">
+      <h2>Manage Players</h2>
+      <div class="form-group">
+        <div style="display:flex;gap:8px;">
+          <input type="text" id="new-player-name" placeholder="Player name" style="flex:1;">
+          <button class="btn btn-primary" onclick="addPlayer()">Add</button>
+        </div>
+      </div>
+      ${state.players.length === 0 ? '<p style="color:var(--gray-400);font-size:0.85rem;">No players added yet</p>' : `
+        <table class="leaderboard">
+          <thead><tr><th>Player</th><th class="center">Masters</th><th></th></tr></thead>
+          <tbody>
+            ${state.players.map(p => `
+              <tr>
+                <td>${p.name}</td>
+                <td class="center">
+                  <input type="checkbox" ${state.mastersEntrants.includes(p.id)?'checked':''} onchange="toggleMastersEntrant('${p.id}', this.checked)">
+                </td>
+                <td><button class="delete-btn" onclick="deletePlayer('${p.id}')">&#10005;</button></td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      `}
+    </div>
+
+    <div class="card">
+      <h2>The Masters Settings</h2>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Buy-in ($)</label>
+          <input type="number" value="${state.mastersBuyIn}" onchange="state.mastersBuyIn=parseInt(this.value);saveState();">
+        </div>
+        <div class="form-group">
+          <label>Entrants</label>
+          <input type="text" value="${state.mastersEntrants.length} players" disabled>
+        </div>
+      </div>
+      <p style="font-size:0.8rem;color:var(--gray-500);">Check "Masters" next to each player above to enter them in The Masters.</p>
+    </div>
+
+    <div class="card">
+      <h2>Admin PIN</h2>
+      <div class="form-group">
+        <label>Change PIN</label>
+        <div style="display:flex;gap:8px;">
+          <input type="text" id="new-pin" placeholder="New 4-digit PIN" maxlength="8" style="flex:1;">
+          <button class="btn btn-primary" onclick="changePin()">Update</button>
+        </div>
+      </div>
+      <p style="font-size:0.75rem;color:var(--gray-500);">Current PIN: ${state.adminPin}</p>
+      <button class="btn btn-secondary btn-sm" style="margin-top:8px;" onclick="adminUnlocked=false;showPage('course');toast('Admin locked');">Lock Admin</button>
+    </div>
+
+    <div class="card">
+      <h2>Data Management</h2>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn btn-secondary" onclick="exportData()">Export Data</button>
+        <button class="btn btn-secondary" onclick="document.getElementById('import-file').click()">Import Data</button>
+        <input type="file" id="import-file" accept=".json" style="display:none;" onchange="importData(event)">
+        <button class="btn btn-danger" onclick="resetData()">Reset All</button>
+      </div>
+      <p style="font-size:0.75rem;color:var(--gray-500);margin-top:8px;">Export to share data between devices or as a backup.</p>
+    </div>
+  `;
+}
+
+function addPlayer() {
+  const input = document.getElementById('new-player-name');
+  const name = input.value.trim();
+  if (!name) return;
+  if (state.players.some(p => p.name.toLowerCase() === name.toLowerCase())) { toast('Player already exists'); return; }
+  state.players.push({ id: genId(), name });
+  saveState();
+  renderPage('admin');
+  toast(`${name} added!`);
+}
+
+function deletePlayer(id) {
+  const player = state.players.find(p => p.id === id);
+  if (!confirm(`Remove ${player ? player.name : 'this player'}? Their scores will remain.`)) return;
+  state.players = state.players.filter(p => p.id !== id);
+  state.mastersEntrants = state.mastersEntrants.filter(eid => eid !== id);
+  saveState();
+  renderPage('admin');
+  toast('Player removed');
+}
+
+function toggleMastersEntrant(id, checked) {
+  if (checked && !state.mastersEntrants.includes(id)) state.mastersEntrants.push(id);
+  else state.mastersEntrants = state.mastersEntrants.filter(eid => eid !== id);
+  saveState();
+}
+
+function exportData() {
+  const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'canyon-meadows-snips-backup.json';
+  a.click();
+  URL.revokeObjectURL(url);
+  toast('Data exported!');
+}
+
+function importData(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function(ev) {
+    try {
+      const data = JSON.parse(ev.target.result);
+      state = { ...getDefaultState(), ...data };
+      saveState();
+      renderPage('admin');
+      toast('Data imported!');
+    } catch { toast('Invalid file'); }
+  };
+  reader.readAsText(file);
+}
+
+function resetData() {
+  if (!confirm('This will delete ALL data. Are you sure?')) return;
+  if (!confirm('Really? This cannot be undone.')) return;
+  state = getDefaultState();
+  saveState();
+  renderPage('admin');
+  toast('All data reset');
+}
+
+// ===== HELPERS =====
+function formatDate(d) {
+  const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const parts = d.split('-');
+  return `${months[parseInt(parts[1])-1]} ${parseInt(parts[2])}, ${parts[0]}`;
+}
+
+function changePin() {
+  const newPin = document.getElementById('new-pin').value.trim();
+  if (!newPin || newPin.length < 4) { toast('PIN must be at least 4 characters'); return; }
+  state.adminPin = newPin;
+  saveState();
+  renderPage('admin');
+  toast('PIN updated!');
+}
+
+// ===== SEED TEST DATA =====
+function seedTestData() {
+  if (state.players.length > 0) return; // Only seed if empty
+
+  const testPlayers = [
+    { id: 'p1', name: 'Brennan' },
+    { id: 'p2', name: 'Murph' },
+    { id: 'p3', name: 'Davo' },
+    { id: 'p4', name: 'Kev' },
+    { id: 'p5', name: 'Stoney' },
+    { id: 'p6', name: 'Mackie' },
+    { id: 'p7', name: 'Trev' },
+    { id: 'p8', name: 'JP' },
+    { id: 'p9', name: 'Gordo' },
+    { id: 'p10', name: 'Wilsy' },
+    { id: 'p11', name: 'BJ' },
+    { id: 'p12', name: 'Hirsch' },
+    { id: 'p13', name: 'Chicken' },
+    { id: 'p14', name: 'Coltsy' },
+    { id: 'p15', name: 'Hags' },
+    { id: 'p16', name: 'Riles' }
+  ];
+
+  state.players = testPlayers;
+  state.mastersEntrants = testPlayers.map(p => p.id);
+
+  // Helper to make a realistic round (scores around 72-95 with occasional birdies)
+  function makeRound(playerId, date, w1, w2, skill) {
+    const scores = COURSE.holes.map(h => {
+      const base = h.par + skill; // skill is 0 for good, 1-3 for avg/bad
+      const variance = Math.floor(Math.random() * 4) - 1; // -1 to +2
+      const score = Math.max(h.par - 2, base + variance);
+      return score;
+    });
+    return { id: genId(), playerId, date, witnesses: [w1, w2], scores };
+  }
+
+  // Generate Masters rounds (a few per player over the season)
+  const dates = ['2026-01-10','2026-01-17','2026-01-24','2026-02-07','2026-02-14','2026-02-21','2026-03-01','2026-03-07'];
+  const skills = { p1:0, p2:1, p3:0, p4:1, p5:2, p6:1, p7:0, p8:2, p9:1, p10:1, p11:2, p12:0, p13:2, p14:1, p15:1, p16:2 };
+
+  testPlayers.forEach(p => {
+    const numRounds = 3 + Math.floor(Math.random() * 4); // 3-6 rounds
+    for (let i = 0; i < numRounds; i++) {
+      const dateIdx = Math.floor(Math.random() * dates.length);
+      const w1 = testPlayers[(testPlayers.indexOf(p) + 1) % testPlayers.length].name;
+      const w2 = testPlayers[(testPlayers.indexOf(p) + 2) % testPlayers.length].name;
+      state.mastersScores.push(makeRound(p.id, dates[dateIdx], w1, w2, skills[p.id]));
+    }
+  });
+
+  // Generate some Snips & KPs weekend rounds
+  const weekendDates = ['2026-01-11','2026-01-18','2026-01-25','2026-02-08','2026-02-15','2026-02-22','2026-03-01','2026-03-08'];
+  weekendDates.forEach(date => {
+    // Random 4-8 players per round
+    const shuffled = [...testPlayers].sort(() => Math.random() - 0.5);
+    const roundPlayers = shuffled.slice(0, 4 + Math.floor(Math.random() * 5)).map(p => p.id);
+
+    const kps = [];
+    PAR3_HOLES.forEach(hole => {
+      if (Math.random() > 0.3) { // 70% chance someone gets KP
+        kps.push({ hole, playerId: roundPlayers[Math.floor(Math.random() * roundPlayers.length)] });
+      }
+    });
+
+    const snips = [];
+    COURSE.holes.forEach(h => {
+      if (Math.random() > 0.85) { // ~15% chance of a snip on any hole
+        snips.push({ hole: h.num, playerId: roundPlayers[Math.floor(Math.random() * roundPlayers.length)] });
+      }
+    });
+
+    // Calculate payouts
+    const pot = roundPlayers.length * 10;
+    const totalEvents = kps.length + snips.length;
+    const payouts = {};
+    if (totalEvents > 0) {
+      const perEvent = Math.floor(pot / totalEvents);
+      [...kps, ...snips].forEach(e => {
+        payouts[e.playerId] = (payouts[e.playerId] || 0) + perEvent;
+      });
+    }
+
+    state.snipsRounds.push({
+      id: genId(), date, players: roundPlayers, potPerPlayer: 10,
+      kps, snips, payouts
+    });
+  });
+
+  saveState();
+}
+
+seedTestData();
+
+// Initial render
+renderPage('course');
+</script>
+
+
+
+</body></html>
